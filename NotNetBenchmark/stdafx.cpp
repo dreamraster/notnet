@@ -1,0 +1,5 @@
+/*
+    NotNetBenchmark
+*/
+
+#include "stdafx.h"

@@ -1,0 +1,426 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="includes">
+      <UniqueIdentifier>{8db7ec04-acdb-4fd9-80c0-48ca245010e1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="includes\NotNetRuntime">
+      <UniqueIdentifier>{df848533-36aa-48e0-a65e-c1538f10109f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="includes\NotNetRuntime\External">
+      <UniqueIdentifier>{bb173ada-d6cc-4458-9242-d7dc2a348701}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="includes\NotNetRuntime\External\gc">
+      <UniqueIdentifier>{98aa86cc-8f13-4a81-95c6-14ed5111a82b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="includes\NotNetRuntime\External\rde">
+      <UniqueIdentifier>{26179d80-7160-4701-a917-4ba1d46bafce}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="includes\NotNetRuntime\Internal">
+      <UniqueIdentifier>{66ad8573-637d-4dcb-bec9-1fde4b2cc5f6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="includes\NotNetRuntime\System">
+      <UniqueIdentifier>{dc92f786-6254-4b55-a7a1-1fdfc28ec625}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="includes\NotNetRuntime\System\Collections">
+      <UniqueIdentifier>{6ead03da-eafe-4144-8403-3a24c979b567}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="includes\NotNetRuntime\System\Collections\Generic">
+      <UniqueIdentifier>{d3c45801-c71c-4899-b034-0b2245894877}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="includes\NotNetRuntime\System\Globalization">
+      <UniqueIdentifier>{3ecbf7fe-f53c-43e7-96ca-33a2b78724f9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="includes\NotNetRuntime\System\Text">
+      <UniqueIdentifier>{22ce6d24-1b2c-410a-9462-46cf2bba43ba}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources">
+      <UniqueIdentifier>{4b23aff7-bc04-4099-924d-8c87ecf7bf0a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\External">
+      <UniqueIdentifier>{a8547f24-5f3a-4f31-8203-98c6d2fd897b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\External\rde">
+      <UniqueIdentifier>{4221678a-4ae6-4dca-a09f-64340c6569a8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\System">
+      <UniqueIdentifier>{d1764c09-80e6-46b5-bce4-dd4580e1ff20}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\System\Collections">
+      <UniqueIdentifier>{8a8c0500-7342-494b-a33d-953fae050fb9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\System\Text">
+      <UniqueIdentifier>{3e4362b4-b412-4444-91c9-8de6b72c1998}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="includes\NotNetRuntime\Assert.h">
+      <Filter>includes\NotNetRuntime</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\Defines.h">
+      <Filter>includes\NotNetRuntime</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\InitOptions.h">
+      <Filter>includes\NotNetRuntime</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\InterfaceMapper.h">
+      <Filter>includes\NotNetRuntime</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\NotNetRuntime.h">
+      <Filter>includes\NotNetRuntime</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\StringPooler.h">
+      <Filter>includes\NotNetRuntime</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\gc\gc.h">
+      <Filter>includes\NotNetRuntime\External\gc</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\gc\gc_allocator.h">
+      <Filter>includes\NotNetRuntime\External\gc</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\gc\gc_amiga_redirects.h">
+      <Filter>includes\NotNetRuntime\External\gc</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\gc\gc_backptr.h">
+      <Filter>includes\NotNetRuntime\External\gc</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\gc\gc_config_macros.h">
+      <Filter>includes\NotNetRuntime\External\gc</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\gc\gc_cpp.h">
+      <Filter>includes\NotNetRuntime\External\gc</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\gc\gc_gcj.h">
+      <Filter>includes\NotNetRuntime\External\gc</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\gc\gc_inline.h">
+      <Filter>includes\NotNetRuntime\External\gc</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\gc\gc_mark.h">
+      <Filter>includes\NotNetRuntime\External\gc</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\gc\gc_pthread_redirects.h">
+      <Filter>includes\NotNetRuntime\External\gc</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\gc\gc_tiny_fl.h">
+      <Filter>includes\NotNetRuntime\External\gc</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\gc\gc_typed.h">
+      <Filter>includes\NotNetRuntime\External\gc</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\gc\gc_version.h">
+      <Filter>includes\NotNetRuntime\External\gc</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\gc\javaxfc.h">
+      <Filter>includes\NotNetRuntime\External\gc</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\gc\leak_detector.h">
+      <Filter>includes\NotNetRuntime\External\gc</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\gc\new_gc_alloc.h">
+      <Filter>includes\NotNetRuntime\External\gc</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\gc\weakpointer.h">
+      <Filter>includes\NotNetRuntime\External\gc</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\rde\algorithm.h">
+      <Filter>includes\NotNetRuntime\External\rde</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\rde\alignment.h">
+      <Filter>includes\NotNetRuntime\External\rde</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\rde\allocator.h">
+      <Filter>includes\NotNetRuntime\External\rde</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\rde\basic_string.h">
+      <Filter>includes\NotNetRuntime\External\rde</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\rde\buffer_allocator.h">
+      <Filter>includes\NotNetRuntime\External\rde</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\rde\cow_string_storage.h">
+      <Filter>includes\NotNetRuntime\External\rde</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\rde\fixed_array.h">
+      <Filter>includes\NotNetRuntime\External\rde</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\rde\fixed_list.h">
+      <Filter>includes\NotNetRuntime\External\rde</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\rde\fixed_sorted_vector.h">
+      <Filter>includes\NotNetRuntime\External\rde</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\rde\fixed_substring.h">
+      <Filter>includes\NotNetRuntime\External\rde</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\rde\fixed_vector.h">
+      <Filter>includes\NotNetRuntime\External\rde</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\rde\functional.h">
+      <Filter>includes\NotNetRuntime\External\rde</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\rde\hash.h">
+      <Filter>includes\NotNetRuntime\External\rde</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\rde\hash_map.h">
+      <Filter>includes\NotNetRuntime\External\rde</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\rde\int_to_type.h">
+      <Filter>includes\NotNetRuntime\External\rde</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\rde\intrusive_list.h">
+      <Filter>includes\NotNetRuntime\External\rde</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\rde\intrusive_slist.h">
+      <Filter>includes\NotNetRuntime\External\rde</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\rde\iterator.h">
+      <Filter>includes\NotNetRuntime\External\rde</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\rde\list.h">
+      <Filter>includes\NotNetRuntime\External\rde</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\rde\map.h">
+      <Filter>includes\NotNetRuntime\External\rde</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\rde\pair.h">
+      <Filter>includes\NotNetRuntime\External\rde</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\rde\radix_sorter.h">
+      <Filter>includes\NotNetRuntime\External\rde</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\rde\rb_tree.h">
+      <Filter>includes\NotNetRuntime\External\rde</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\rde\rde_string.h">
+      <Filter>includes\NotNetRuntime\External\rde</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\rde\rdestl.h">
+      <Filter>includes\NotNetRuntime\External\rde</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\rde\rdestl_common.h">
+      <Filter>includes\NotNetRuntime\External\rde</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\rde\set.h">
+      <Filter>includes\NotNetRuntime\External\rde</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\rde\simple_string_storage.h">
+      <Filter>includes\NotNetRuntime\External\rde</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\rde\slist.h">
+      <Filter>includes\NotNetRuntime\External\rde</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\rde\sort.h">
+      <Filter>includes\NotNetRuntime\External\rde</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\rde\sorted_vector.h">
+      <Filter>includes\NotNetRuntime\External\rde</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\rde\sstream.h">
+      <Filter>includes\NotNetRuntime\External\rde</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\rde\stack.h">
+      <Filter>includes\NotNetRuntime\External\rde</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\rde\stack_allocator.h">
+      <Filter>includes\NotNetRuntime\External\rde</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\rde\string_utils.h">
+      <Filter>includes\NotNetRuntime\External\rde</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\rde\type_traits.h">
+      <Filter>includes\NotNetRuntime\External\rde</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\rde\utility.h">
+      <Filter>includes\NotNetRuntime\External\rde</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\External\rde\vector.h">
+      <Filter>includes\NotNetRuntime\External\rde</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\Internal\__Math__.h">
+      <Filter>includes\NotNetRuntime\Internal</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\Internal\BaseStruct.h">
+      <Filter>includes\NotNetRuntime\Internal</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\Internal\BaseTypes.h">
+      <Filter>includes\NotNetRuntime\Internal</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\Internal\Box.h">
+      <Filter>includes\NotNetRuntime\Internal</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\Internal\Cast.h">
+      <Filter>includes\NotNetRuntime\Internal</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\Internal\EnumWrapper.h">
+      <Filter>includes\NotNetRuntime\Internal</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\Internal\IInterface.h">
+      <Filter>includes\NotNetRuntime\Internal</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\Internal\NewDelete.h">
+      <Filter>includes\NotNetRuntime\Internal</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\Internal\PointerWrapper.h">
+      <Filter>includes\NotNetRuntime\Internal</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\Internal\Primitives.h">
+      <Filter>includes\NotNetRuntime\Internal</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\Internal\Tracer.h">
+      <Filter>includes\NotNetRuntime\Internal</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\Internal\type_traits.h">
+      <Filter>includes\NotNetRuntime\Internal</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\Internal\Typeof.h">
+      <Filter>includes\NotNetRuntime\Internal</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\System\Array.h">
+      <Filter>includes\NotNetRuntime\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\System\CharEnumerator.h">
+      <Filter>includes\NotNetRuntime\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\System\Decimal.h">
+      <Filter>includes\NotNetRuntime\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\System\Delegate.h">
+      <Filter>includes\NotNetRuntime\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\System\ICloneable.h">
+      <Filter>includes\NotNetRuntime\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\System\IComparable.h">
+      <Filter>includes\NotNetRuntime\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\System\IComparable__G1.h">
+      <Filter>includes\NotNetRuntime\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\System\IDisposable.h">
+      <Filter>includes\NotNetRuntime\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\System\IEquatable__G1.h">
+      <Filter>includes\NotNetRuntime\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\System\IFormattable.h">
+      <Filter>includes\NotNetRuntime\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\System\MulticastDelegate.h">
+      <Filter>includes\NotNetRuntime\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\System\Object.h">
+      <Filter>includes\NotNetRuntime\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\System\String.h">
+      <Filter>includes\NotNetRuntime\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\System\StringComparison.h">
+      <Filter>includes\NotNetRuntime\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\System\ValueType.h">
+      <Filter>includes\NotNetRuntime\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\System\Collections\ICollection.h">
+      <Filter>includes\NotNetRuntime\System\Collections</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\System\Collections\IEnumerable.h">
+      <Filter>includes\NotNetRuntime\System\Collections</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\System\Collections\IEnumerator.h">
+      <Filter>includes\NotNetRuntime\System\Collections</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\System\Collections\IList.h">
+      <Filter>includes\NotNetRuntime\System\Collections</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\System\Collections\Generic\ICollection__G1.h">
+      <Filter>includes\NotNetRuntime\System\Collections\Generic</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\System\Collections\Generic\IEnumerable__G1.h">
+      <Filter>includes\NotNetRuntime\System\Collections\Generic</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\System\Collections\Generic\IEnumerator__G1.h">
+      <Filter>includes\NotNetRuntime\System\Collections\Generic</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\System\Collections\Generic\IList__G1.h">
+      <Filter>includes\NotNetRuntime\System\Collections\Generic</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\System\Globalization\NumberStyles.h">
+      <Filter>includes\NotNetRuntime\System\Globalization</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetRuntime\System\Text\StringBuilder.h">
+      <Filter>includes\NotNetRuntime\System\Text</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="sources\InterfaceMapper.cpp">
+      <Filter>sources</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\NotNetRuntime.cpp">
+      <Filter>sources</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\StringPooler.cpp">
+      <Filter>sources</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\External\rde\allocator.cpp">
+      <Filter>sources\External\rde</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\External\rde\intrusive_list.cpp">
+      <Filter>sources\External\rde</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\External\rde\intrusive_slist.cpp">
+      <Filter>sources\External\rde</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\External\rde\list.cpp">
+      <Filter>sources\External\rde</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\External\rde\slist.cpp">
+      <Filter>sources\External\rde</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\CharEnumerator.cpp">
+      <Filter>sources\System</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\Decimal.cpp">
+      <Filter>sources\System</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\Delegate.cpp">
+      <Filter>sources\System</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\ICloneable.cpp">
+      <Filter>sources\System</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\IComparable.cpp">
+      <Filter>sources\System</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\IDisposable.cpp">
+      <Filter>sources\System</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\IFormattable.cpp">
+      <Filter>sources\System</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\MulticastDelegate.cpp">
+      <Filter>sources\System</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\Object.cpp">
+      <Filter>sources\System</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\String.cpp">
+      <Filter>sources\System</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\Collections\ICollection.cpp">
+      <Filter>sources\System\Collections</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\Collections\IEnumerable.cpp">
+      <Filter>sources\System\Collections</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\Collections\IEnumerator.cpp">
+      <Filter>sources\System\Collections</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\Collections\IList.cpp">
+      <Filter>sources\System\Collections</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\Text\StringBuilder.cpp">
+      <Filter>sources\System\Text</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

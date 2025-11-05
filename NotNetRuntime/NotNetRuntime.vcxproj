@@ -1,0 +1,324 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="12.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{73E42CAE-8779-4600-B1D0-66075C3D2611}</ProjectGuid>
+    <RootNamespace>NotNetCppCore</RootNamespace>
+    <SccProjectName>SAK</SccProjectName>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccProvider>SAK</SccProvider>
+    <Keyword>ManagedCProj</Keyword>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <CLRSupport>false</CLRSupport>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <CLRSupport>false</CLRSupport>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <CLRSupport>false</CLRSupport>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <CLRSupport>false</CLRSupport>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>12.0.30501.0</_ProjectFileVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <OutDir>$(SolutionDir)\bin\$(Configuration)\</OutDir>
+    <IntDir>$(SolutionDir)\obj\$(Configuration)\$(ProjectName)</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>$(SolutionDir)\bin\$(Configuration)\</OutDir>
+    <IntDir>$(SolutionDir)\obj\$(Configuration)\$(ProjectName)</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <AdditionalIncludeDirectories>includes;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>GC_DEBUG;WIN32;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <RuntimeTypeInfo>false</RuntimeTypeInfo>
+      <PrecompiledHeader />
+      <PrecompiledHeaderFile />
+      <WarningLevel>Level4</WarningLevel>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <DisableSpecificWarnings>4706;4127;4291;4996;4100;4816;4018;4200;4127;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <AdditionalIncludeDirectories>includes;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>GC_DEBUG;WIN32;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <RuntimeTypeInfo>false</RuntimeTypeInfo>
+      <PrecompiledHeader>
+      </PrecompiledHeader>
+      <PrecompiledHeaderFile>
+      </PrecompiledHeaderFile>
+      <WarningLevel>Level4</WarningLevel>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <DisableSpecificWarnings>4706;4127;4291;4996;4100;4816;4018;4200;4127;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <Optimization>Full</Optimization>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <OmitFramePointers>true</OmitFramePointers>
+      <AdditionalIncludeDirectories>includes;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <StringPooling>true</StringPooling>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <RuntimeTypeInfo>false</RuntimeTypeInfo>
+      <PrecompiledHeader />
+      <PrecompiledHeaderFile />
+      <WarningLevel>Level4</WarningLevel>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <CallingConvention>Cdecl</CallingConvention>
+      <DisableSpecificWarnings>4706;4127;4291;4996;4100;4816;4018;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+    </ClCompile>
+    <Lib>
+      <AdditionalDependencies>
+      </AdditionalDependencies>
+    </Lib>
+    <Lib>
+      <AdditionalLibraryDirectories>
+      </AdditionalLibraryDirectories>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <Optimization>Full</Optimization>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <OmitFramePointers>true</OmitFramePointers>
+      <AdditionalIncludeDirectories>includes;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <StringPooling>true</StringPooling>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <RuntimeTypeInfo>false</RuntimeTypeInfo>
+      <PrecompiledHeader>
+      </PrecompiledHeader>
+      <PrecompiledHeaderFile>
+      </PrecompiledHeaderFile>
+      <WarningLevel>Level4</WarningLevel>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <CallingConvention>Cdecl</CallingConvention>
+      <DisableSpecificWarnings>4706;4127;4291;4996;4100;4816;4018;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+    </ClCompile>
+    <Lib>
+      <AdditionalDependencies>
+      </AdditionalDependencies>
+    </Lib>
+    <Lib>
+      <AdditionalLibraryDirectories>
+      </AdditionalLibraryDirectories>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <Reference Include="System">
+      <CopyLocalSatelliteAssemblies>true</CopyLocalSatelliteAssemblies>
+      <ReferenceOutputAssembly>true</ReferenceOutputAssembly>
+    </Reference>
+    <Reference Include="System.Data">
+      <CopyLocalSatelliteAssemblies>true</CopyLocalSatelliteAssemblies>
+      <ReferenceOutputAssembly>true</ReferenceOutputAssembly>
+    </Reference>
+    <Reference Include="System.Xml">
+      <CopyLocalSatelliteAssemblies>true</CopyLocalSatelliteAssemblies>
+      <ReferenceOutputAssembly>true</ReferenceOutputAssembly>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="includes\NotNetRuntime\Assert.h" />
+    <ClInclude Include="includes\NotNetRuntime\Defines.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\gc\gc.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\gc\gc_allocator.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\gc\gc_amiga_redirects.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\gc\gc_backptr.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\gc\gc_config_macros.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\gc\gc_cpp.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\gc\gc_gcj.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\gc\gc_inline.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\gc\gc_mark.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\gc\gc_pthread_redirects.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\gc\gc_tiny_fl.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\gc\gc_typed.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\gc\gc_version.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\gc\javaxfc.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\gc\leak_detector.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\gc\new_gc_alloc.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\gc\weakpointer.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\rde\algorithm.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\rde\alignment.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\rde\allocator.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\rde\basic_string.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\rde\buffer_allocator.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\rde\cow_string_storage.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\rde\fixed_array.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\rde\fixed_list.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\rde\fixed_sorted_vector.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\rde\fixed_substring.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\rde\fixed_vector.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\rde\functional.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\rde\hash.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\rde\hash_map.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\rde\intrusive_list.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\rde\intrusive_slist.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\rde\int_to_type.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\rde\iterator.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\rde\list.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\rde\map.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\rde\pair.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\rde\radix_sorter.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\rde\rb_tree.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\rde\rdestl.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\rde\rdestl_common.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\rde\rde_string.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\rde\set.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\rde\simple_string_storage.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\rde\slist.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\rde\sort.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\rde\sorted_vector.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\rde\sstream.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\rde\stack.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\rde\stack_allocator.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\rde\string_utils.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\rde\type_traits.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\rde\utility.h" />
+    <ClInclude Include="includes\NotNetRuntime\External\rde\vector.h" />
+    <ClInclude Include="includes\NotNetRuntime\InitOptions.h" />
+    <ClInclude Include="includes\NotNetRuntime\InterfaceMapper.h" />
+    <ClInclude Include="includes\NotNetRuntime\Internal\BaseStruct.h" />
+    <ClInclude Include="includes\NotNetRuntime\Internal\BaseTypes.h" />
+    <ClInclude Include="includes\NotNetRuntime\Internal\Box.h" />
+    <ClInclude Include="includes\NotNetRuntime\Internal\Cast.h" />
+    <ClInclude Include="includes\NotNetRuntime\Internal\EnumWrapper.h" />
+    <ClInclude Include="includes\NotNetRuntime\Internal\IInterface.h" />
+    <ClInclude Include="includes\NotNetRuntime\Internal\NewDelete.h" />
+    <ClInclude Include="includes\NotNetRuntime\Internal\PointerWrapper.h" />
+    <ClInclude Include="includes\NotNetRuntime\Internal\Primitives.h" />
+    <ClInclude Include="includes\NotNetRuntime\Internal\Tracer.h" />
+    <ClInclude Include="includes\NotNetRuntime\Internal\Typeof.h" />
+    <ClInclude Include="includes\NotNetRuntime\Internal\type_traits.h" />
+    <ClInclude Include="includes\NotNetRuntime\Internal\__Math__.h" />
+    <ClInclude Include="includes\NotNetRuntime\NotNetRuntime.h" />
+    <ClInclude Include="includes\NotNetRuntime\StringPooler.h" />
+    <ClInclude Include="includes\NotNetRuntime\System\Array.h" />
+    <ClInclude Include="includes\NotNetRuntime\System\CharEnumerator.h" />
+    <ClInclude Include="includes\NotNetRuntime\System\Collections\Generic\ICollection__G1.h" />
+    <ClInclude Include="includes\NotNetRuntime\System\Collections\Generic\IEnumerable__G1.h" />
+    <ClInclude Include="includes\NotNetRuntime\System\Collections\Generic\IEnumerator__G1.h" />
+    <ClInclude Include="includes\NotNetRuntime\System\Collections\Generic\IList__G1.h" />
+    <ClInclude Include="includes\NotNetRuntime\System\Collections\ICollection.h" />
+    <ClInclude Include="includes\NotNetRuntime\System\Collections\IEnumerable.h" />
+    <ClInclude Include="includes\NotNetRuntime\System\Collections\IEnumerator.h" />
+    <ClInclude Include="includes\NotNetRuntime\System\Collections\IList.h" />
+    <ClInclude Include="includes\NotNetRuntime\System\Decimal.h" />
+    <ClInclude Include="includes\NotNetRuntime\System\Delegate.h" />
+    <ClInclude Include="includes\NotNetRuntime\System\Globalization\NumberStyles.h" />
+    <ClInclude Include="includes\NotNetRuntime\System\ICloneable.h" />
+    <ClInclude Include="includes\NotNetRuntime\System\IComparable.h" />
+    <ClInclude Include="includes\NotNetRuntime\System\IComparable__G1.h" />
+    <ClInclude Include="includes\NotNetRuntime\System\IDisposable.h" />
+    <ClInclude Include="includes\NotNetRuntime\System\IEquatable__G1.h" />
+    <ClInclude Include="includes\NotNetRuntime\System\IFormattable.h" />
+    <ClInclude Include="includes\NotNetRuntime\System\MulticastDelegate.h" />
+    <ClInclude Include="includes\NotNetRuntime\System\Object.h" />
+    <ClInclude Include="includes\NotNetRuntime\System\String.h" />
+    <ClInclude Include="includes\NotNetRuntime\System\StringComparison.h" />
+    <ClInclude Include="includes\NotNetRuntime\System\Text\StringBuilder.h" />
+    <ClInclude Include="includes\NotNetRuntime\System\ValueType.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="sources\External\rde\allocator.cpp" />
+    <ClCompile Include="sources\External\rde\intrusive_list.cpp" />
+    <ClCompile Include="sources\External\rde\intrusive_slist.cpp" />
+    <ClCompile Include="sources\External\rde\list.cpp" />
+    <ClCompile Include="sources\External\rde\slist.cpp" />
+    <ClCompile Include="sources\InterfaceMapper.cpp" />
+    <ClCompile Include="sources\NotNetRuntime.cpp" />
+    <ClCompile Include="sources\StringPooler.cpp" />
+    <ClCompile Include="sources\System\CharEnumerator.cpp" />
+    <ClCompile Include="sources\System\Collections\ICollection.cpp" />
+    <ClCompile Include="sources\System\Collections\IEnumerable.cpp" />
+    <ClCompile Include="sources\System\Collections\IEnumerator.cpp" />
+    <ClCompile Include="sources\System\Collections\IList.cpp" />
+    <ClCompile Include="sources\System\Decimal.cpp" />
+    <ClCompile Include="sources\System\Delegate.cpp" />
+    <ClCompile Include="sources\System\ICloneable.cpp" />
+    <ClCompile Include="sources\System\IComparable.cpp" />
+    <ClCompile Include="sources\System\IDisposable.cpp" />
+    <ClCompile Include="sources\System\IFormattable.cpp" />
+    <ClCompile Include="sources\System\MulticastDelegate.cpp" />
+    <ClCompile Include="sources\System\Object.cpp" />
+    <ClCompile Include="sources\System\String.cpp" />
+    <ClCompile Include="sources\System\Text\StringBuilder.cpp" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

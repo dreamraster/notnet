@@ -1,0 +1,335 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="12.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{21A34C27-65D6-462B-92AD-7C5AF0799169}</ProjectGuid>
+    <RootNamespace>NotNetCppCore</RootNamespace>
+    <SccProjectName>SAK</SccProjectName>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccProvider>SAK</SccProvider>
+    <Keyword>ManagedCProj</Keyword>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <CLRSupport>false</CLRSupport>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <CLRSupport>false</CLRSupport>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <CLRSupport>false</CLRSupport>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <CLRSupport>false</CLRSupport>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>12.0.30501.0</_ProjectFileVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <OutDir>$(SolutionDir)\bin\$(Configuration)\</OutDir>
+    <IntDir>$(SolutionDir)\obj\$(Configuration)\$(ProjectName)</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>$(SolutionDir)\bin\$(Configuration)\</OutDir>
+    <IntDir>$(SolutionDir)\obj\$(Configuration)\$(ProjectName)</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <AdditionalIncludeDirectories>includes;$(SolutionDir)/NotNetRuntime/includes;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>GC_DEBUG;WIN32;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <RuntimeTypeInfo>false</RuntimeTypeInfo>
+      <PrecompiledHeader />
+      <PrecompiledHeaderFile />
+      <WarningLevel>Level4</WarningLevel>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <DisableSpecificWarnings>4127;4706;4291;4996;4100;4816;4200;4127;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+      <ForcedIncludeFiles>$(ProjectDir)\includes\NotNetSystem\DisabledTypes.h;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <AdditionalIncludeDirectories>includes;$(SolutionDir)/NotNetRuntime/includes;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>GC_DEBUG;WIN32;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <RuntimeTypeInfo>false</RuntimeTypeInfo>
+      <PrecompiledHeader>
+      </PrecompiledHeader>
+      <PrecompiledHeaderFile>
+      </PrecompiledHeaderFile>
+      <WarningLevel>Level4</WarningLevel>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <DisableSpecificWarnings>4127;4706;4291;4996;4100;4816;4200;4127;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+      <ForcedIncludeFiles>$(ProjectDir)\includes\NotNetSystem\DisabledTypes.h;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <Optimization>Full</Optimization>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <OmitFramePointers>true</OmitFramePointers>
+      <AdditionalIncludeDirectories>includes;$(SolutionDir)/NotNetRuntime/includes;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <StringPooling>true</StringPooling>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <RuntimeTypeInfo>false</RuntimeTypeInfo>
+      <PrecompiledHeader />
+      <PrecompiledHeaderFile />
+      <WarningLevel>Level4</WarningLevel>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <CallingConvention>Cdecl</CallingConvention>
+      <ForcedIncludeFiles>$(ProjectDir)\includes\NotNetSystem\DisabledTypes.h;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <DisableSpecificWarnings>4127;4706;4291;4100;4816;4996</DisableSpecificWarnings>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <Optimization>Full</Optimization>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <OmitFramePointers>true</OmitFramePointers>
+      <AdditionalIncludeDirectories>includes;$(SolutionDir)/NotNetRuntime/includes;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <StringPooling>true</StringPooling>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <RuntimeTypeInfo>false</RuntimeTypeInfo>
+      <PrecompiledHeader>
+      </PrecompiledHeader>
+      <PrecompiledHeaderFile>
+      </PrecompiledHeaderFile>
+      <WarningLevel>Level4</WarningLevel>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <CallingConvention>Cdecl</CallingConvention>
+      <ForcedIncludeFiles>$(ProjectDir)\includes\NotNetSystem\DisabledTypes.h;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <DisableSpecificWarnings>4127;4706;4291;4100;4816;4996</DisableSpecificWarnings>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <Reference Include="System">
+      <CopyLocalSatelliteAssemblies>true</CopyLocalSatelliteAssemblies>
+      <ReferenceOutputAssembly>true</ReferenceOutputAssembly>
+    </Reference>
+    <Reference Include="System.Data">
+      <CopyLocalSatelliteAssemblies>true</CopyLocalSatelliteAssemblies>
+      <ReferenceOutputAssembly>true</ReferenceOutputAssembly>
+    </Reference>
+    <Reference Include="System.Xml">
+      <CopyLocalSatelliteAssemblies>true</CopyLocalSatelliteAssemblies>
+      <ReferenceOutputAssembly>true</ReferenceOutputAssembly>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="includes\NotNetSystem\DisabledTypes.h" />
+    <ClInclude Include="includes\NotNetSystem\NotNetSystem.h" />
+    <ClInclude Include="includes\NotNetSystem\SystemForward.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Activator.h" />
+    <ClInclude Include="includes\NotNetSystem\System\ArgumentException.h" />
+    <ClInclude Include="includes\NotNetSystem\System\ArgumentNullException.h" />
+    <ClInclude Include="includes\NotNetSystem\System\ArgumentOutOfRangeException.h" />
+    <ClInclude Include="includes\NotNetSystem\System\ArithmeticException.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Attribute.h" />
+    <ClInclude Include="includes\NotNetSystem\System\BitConverter.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Collections\ArrayList.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Collections\BitArray.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Collections\CollectionBase.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Collections\Comparer.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Collections\DictionaryBase.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Collections\DictionaryEntry.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Collections\Generic\Dictionary__G2.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Collections\Generic\IDictionary__G2.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Collections\Generic\KeyValuePair__G2.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Collections\Generic\List__G1.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Collections\Hashtable.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Collections\IComparer.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Collections\IDictionary.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Collections\IDictionaryEnumerator.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Collections\IHashCodeProvider.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Collections\ObjectModel\Collection__G1.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Collections\Queue.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Collections\ReadOnlyCollectionBase.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Collections\SortedList.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Collections\Specialized\BitVector32.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Collections\Specialized\HybridDictionary.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Collections\Specialized\ListDictionary.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Collections\Specialized\StringCollection.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Collections\Specialized\StringEnumerator.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Console.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Convert.h" />
+    <ClInclude Include="includes\NotNetSystem\System\DateTime.h" />
+    <ClInclude Include="includes\NotNetSystem\System\DBNull.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Diagnostics\Debug.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Diagnostics\Trace.h" />
+    <ClInclude Include="includes\NotNetSystem\System\DivideByZeroException.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Environment.h" />
+    <ClInclude Include="includes\NotNetSystem\System\EventArgs.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Exception.h" />
+    <ClInclude Include="includes\NotNetSystem\System\GC.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Globalization\CultureInfo.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Globalization\NumberFormatInfo.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Globalization\UnicodeCategory.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Guid.h" />
+    <ClInclude Include="includes\NotNetSystem\System\IAsyncResult.h" />
+    <ClInclude Include="includes\NotNetSystem\System\IConvertible.h" />
+    <ClInclude Include="includes\NotNetSystem\System\IFormatProvider.h" />
+    <ClInclude Include="includes\NotNetSystem\System\IntPtr.h" />
+    <ClInclude Include="includes\NotNetSystem\System\InvalidOperationException.h" />
+    <ClInclude Include="includes\NotNetSystem\System\IO\BinaryReader.h" />
+    <ClInclude Include="includes\NotNetSystem\System\IO\BinaryWriter.h" />
+    <ClInclude Include="includes\NotNetSystem\System\IO\Directory.h" />
+    <ClInclude Include="includes\NotNetSystem\System\IO\DirectoryInfo.h" />
+    <ClInclude Include="includes\NotNetSystem\System\IO\File.h" />
+    <ClInclude Include="includes\NotNetSystem\System\IO\FileAccess.h" />
+    <ClInclude Include="includes\NotNetSystem\System\IO\FileInfo.h" />
+    <ClInclude Include="includes\NotNetSystem\System\IO\FileMode.h" />
+    <ClInclude Include="includes\NotNetSystem\System\IO\FileStream.h" />
+    <ClInclude Include="includes\NotNetSystem\System\IO\FileSystemInfo.h" />
+    <ClInclude Include="includes\NotNetSystem\System\IO\MemoryStream.h" />
+    <ClInclude Include="includes\NotNetSystem\System\IO\Stream.h" />
+    <ClInclude Include="includes\NotNetSystem\System\IO\StreamReader.h" />
+    <ClInclude Include="includes\NotNetSystem\System\IO\StreamWriter.h" />
+    <ClInclude Include="includes\NotNetSystem\System\IO\TextReader.h" />
+    <ClInclude Include="includes\NotNetSystem\System\IO\TextWriter.h" />
+    <ClInclude Include="includes\NotNetSystem\System\MarshalByRefObject.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Math.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Net\IPAddress.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Net\Various.h" />
+    <ClInclude Include="includes\NotNetSystem\System\NotImplementedException.h" />
+    <ClInclude Include="includes\NotNetSystem\System\NotSupportedException.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Nullable__G1.h" />
+    <ClInclude Include="includes\NotNetSystem\System\NullReferenceException.h" />
+    <ClInclude Include="includes\NotNetSystem\System\OverflowException.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Predicate__G1.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Random.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Reflection\BindingFlags.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Reflection\MethodBase.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Reflection\MethodInfo.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Reflection\Missing.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Runtime\InteropServices\GCHandle.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Runtime\InteropServices\GCHandleType.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Runtime\InteropServices\UnmanagedType.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Runtime\InteropServices\_Attribute.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Runtime\InteropServices\_Exception.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Runtime\InteropServices\_Thread.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Runtime\Serialization\FormatterConverter.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Runtime\Serialization\ISerializable.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Runtime\Serialization\ISerializationSurrogate.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Runtime\Serialization\SerializationEntry.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Runtime\Serialization\SerializationInfo.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Runtime\Serialization\SerializationInfoEnumerator.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Runtime\Serialization\StreamingContext.h" />
+    <ClInclude Include="includes\NotNetSystem\System\SystemException.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Text\Encoding.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Text\ExtendedNormalizationForms.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Text\NormalizationForm.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Threading\Interlocked.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Threading\Thread.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Threading\ThreadStart.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Threading\WaitHandle.h" />
+    <ClInclude Include="includes\NotNetSystem\System\TimeSpan.h" />
+    <ClInclude Include="includes\NotNetSystem\System\TypeCode.h" />
+    <ClInclude Include="includes\NotNetSystem\System\TypedReference.h" />
+    <ClInclude Include="includes\NotNetSystem\System\UIntPtr.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Uri.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Xml\Schema\ValidationEventArgs.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Xml\Schema\XmlSeverityType.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Xml\XmlNodeType.h" />
+    <ClInclude Include="includes\NotNetSystem\System\Xml\XmlTextWriter.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="sources\NotNetSystem.cpp" />
+    <ClCompile Include="sources\System\ArgumentException.cpp" />
+    <ClCompile Include="sources\System\Attribute.cpp" />
+    <ClCompile Include="sources\System\BitConverter.cpp" />
+    <ClCompile Include="sources\System\Collections\ArrayList.cpp" />
+    <ClCompile Include="sources\System\Collections\DictionaryEntry.cpp" />
+    <ClCompile Include="sources\System\Collections\Hashtable.cpp" />
+    <ClCompile Include="sources\System\Collections\IDictionary.cpp" />
+    <ClCompile Include="sources\System\Collections\IDictionaryEnumerator.cpp" />
+    <ClCompile Include="sources\System\Collections\Queue.cpp" />
+    <ClCompile Include="sources\System\Collections\Specialized\StringCollection.cpp" />
+    <ClCompile Include="sources\System\Collections\Specialized\StringEnumerator.cpp" />
+    <ClCompile Include="sources\System\Convert.cpp" />
+    <ClCompile Include="sources\System\DateTime.cpp" />
+    <ClCompile Include="sources\System\DBNull.cpp" />
+    <ClCompile Include="sources\System\Environment.cpp" />
+    <ClCompile Include="sources\System\Exception.cpp" />
+    <ClCompile Include="sources\System\GC.cpp" />
+    <ClCompile Include="sources\System\Globalization\CultureInfo.cpp" />
+    <ClCompile Include="sources\System\IFormatProvider.cpp" />
+    <ClCompile Include="sources\System\IntPtr.cpp" />
+    <ClCompile Include="sources\System\NotImplementedException.cpp" />
+    <ClCompile Include="sources\System\NotSupportedException.cpp" />
+    <ClCompile Include="sources\System\Random.cpp" />
+    <ClCompile Include="sources\System\Reflection\Missing.cpp" />
+    <ClCompile Include="sources\System\Runtime\InteropServices\_Attribute.cpp" />
+    <ClCompile Include="sources\System\Runtime\InteropServices\_Exception.cpp" />
+    <ClCompile Include="sources\System\Runtime\Serialization\ISerializable.cpp" />
+    <ClCompile Include="sources\System\TimeSpan.cpp" />
+    <ClCompile Include="sources\System\Uri.cpp" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

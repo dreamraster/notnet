@@ -1,0 +1,528 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="includes">
+      <UniqueIdentifier>{622eba21-6da5-4e97-93c0-71cf9c1be6c8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="includes\NotNetSystem">
+      <UniqueIdentifier>{6c42e559-ab90-486d-a26e-86003ab0ebb3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="includes\NotNetSystem\System">
+      <UniqueIdentifier>{a24ea3cd-1859-475d-b7fa-7a51c9e8ee71}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="includes\NotNetSystem\System\Collections">
+      <UniqueIdentifier>{83acf277-24e0-46b9-bab3-1f9067f71dbf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="includes\NotNetSystem\System\Diagnostics">
+      <UniqueIdentifier>{2e5cdcd2-92d0-4f99-8287-fb075fd486ba}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="includes\NotNetSystem\System\Globalization">
+      <UniqueIdentifier>{bc170518-90b1-4714-9a97-6f18ec362291}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="includes\NotNetSystem\System\IO">
+      <UniqueIdentifier>{7c7eb705-8544-4a39-86ff-0c079526a31b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="includes\NotNetSystem\System\Net">
+      <UniqueIdentifier>{4cd84d12-fac1-4b5a-911f-5bfe843d56e8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="includes\NotNetSystem\System\Reflection">
+      <UniqueIdentifier>{468c8163-bd35-4762-ae0b-0546f933bfb0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="includes\NotNetSystem\System\Runtime">
+      <UniqueIdentifier>{575cfe26-e389-41f4-bc5d-80c7ba50b8e3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="includes\NotNetSystem\System\Text">
+      <UniqueIdentifier>{bfe64253-fe39-46c7-8f2c-afe872260706}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="includes\NotNetSystem\System\Threading">
+      <UniqueIdentifier>{2f8f045c-758a-4925-8c24-297915cc7215}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="includes\NotNetSystem\System\Xml">
+      <UniqueIdentifier>{23260f71-3976-4f77-8958-244bc8826c33}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="includes\NotNetSystem\System\Collections\Generic">
+      <UniqueIdentifier>{d3922b5a-908e-4407-8777-1f358a024113}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="includes\NotNetSystem\System\Collections\ObjectModel">
+      <UniqueIdentifier>{292ecbcc-d0c7-417e-bc02-054880dead0c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="includes\NotNetSystem\System\Collections\Specialized">
+      <UniqueIdentifier>{ddee4067-0fb8-4923-b8e7-0e0f0fe4442c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="includes\NotNetSystem\System\Xml\Schema">
+      <UniqueIdentifier>{c696afbc-6b3f-4fd5-a3eb-22311d361a19}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="includes\NotNetSystem\System\Runtime\InteropServices">
+      <UniqueIdentifier>{66f1aca6-24cd-459c-880e-59a6ddb89219}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="includes\NotNetSystem\System\Runtime\Serialization">
+      <UniqueIdentifier>{e138115b-fd2f-44b1-9874-fee88388a235}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources">
+      <UniqueIdentifier>{217da448-9e70-4c44-bfb8-3b950bf513c9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\System">
+      <UniqueIdentifier>{44a5c7da-47ad-4d03-b2eb-99c237e3c726}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\System\Collections">
+      <UniqueIdentifier>{d9918dc6-7319-4af2-a0a9-9852f3c77a20}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\System\Collections\Specialized">
+      <UniqueIdentifier>{1b264096-74c5-4dc3-b9c7-e67ab75a0d5f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\System\Globalization">
+      <UniqueIdentifier>{2db0bdae-f739-4241-9ee4-9df4fc138284}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\System\Reflection">
+      <UniqueIdentifier>{ae6071cd-8047-4468-ab3d-cec05e057f2f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\System\Runtime">
+      <UniqueIdentifier>{544f96c5-9589-45c5-9582-882a45b6366b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\System\Runtime\InteropServices">
+      <UniqueIdentifier>{d745db5f-087b-49e7-8587-94be1a152125}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\System\Runtime\Serialization">
+      <UniqueIdentifier>{33e45b86-89e0-4aec-97ec-ac868c63239c}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="includes\NotNetSystem\DisabledTypes.h">
+      <Filter>includes\NotNetSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\NotNetSystem.h">
+      <Filter>includes\NotNetSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\SystemForward.h">
+      <Filter>includes\NotNetSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Activator.h">
+      <Filter>includes\NotNetSystem\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\ArgumentException.h">
+      <Filter>includes\NotNetSystem\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\ArgumentNullException.h">
+      <Filter>includes\NotNetSystem\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\ArgumentOutOfRangeException.h">
+      <Filter>includes\NotNetSystem\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\ArithmeticException.h">
+      <Filter>includes\NotNetSystem\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Attribute.h">
+      <Filter>includes\NotNetSystem\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\BitConverter.h">
+      <Filter>includes\NotNetSystem\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Console.h">
+      <Filter>includes\NotNetSystem\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Convert.h">
+      <Filter>includes\NotNetSystem\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\DateTime.h">
+      <Filter>includes\NotNetSystem\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\DBNull.h">
+      <Filter>includes\NotNetSystem\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\DivideByZeroException.h">
+      <Filter>includes\NotNetSystem\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Environment.h">
+      <Filter>includes\NotNetSystem\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\EventArgs.h">
+      <Filter>includes\NotNetSystem\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Exception.h">
+      <Filter>includes\NotNetSystem\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\GC.h">
+      <Filter>includes\NotNetSystem\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Guid.h">
+      <Filter>includes\NotNetSystem\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\IAsyncResult.h">
+      <Filter>includes\NotNetSystem\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\IConvertible.h">
+      <Filter>includes\NotNetSystem\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\IFormatProvider.h">
+      <Filter>includes\NotNetSystem\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\IntPtr.h">
+      <Filter>includes\NotNetSystem\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\InvalidOperationException.h">
+      <Filter>includes\NotNetSystem\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\MarshalByRefObject.h">
+      <Filter>includes\NotNetSystem\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Math.h">
+      <Filter>includes\NotNetSystem\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\NotImplementedException.h">
+      <Filter>includes\NotNetSystem\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\NotSupportedException.h">
+      <Filter>includes\NotNetSystem\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Nullable__G1.h">
+      <Filter>includes\NotNetSystem\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\NullReferenceException.h">
+      <Filter>includes\NotNetSystem\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\OverflowException.h">
+      <Filter>includes\NotNetSystem\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Predicate__G1.h">
+      <Filter>includes\NotNetSystem\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Random.h">
+      <Filter>includes\NotNetSystem\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\SystemException.h">
+      <Filter>includes\NotNetSystem\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\TimeSpan.h">
+      <Filter>includes\NotNetSystem\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\TypeCode.h">
+      <Filter>includes\NotNetSystem\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\TypedReference.h">
+      <Filter>includes\NotNetSystem\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\UIntPtr.h">
+      <Filter>includes\NotNetSystem\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Uri.h">
+      <Filter>includes\NotNetSystem\System</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Collections\ArrayList.h">
+      <Filter>includes\NotNetSystem\System\Collections</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Collections\BitArray.h">
+      <Filter>includes\NotNetSystem\System\Collections</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Collections\CollectionBase.h">
+      <Filter>includes\NotNetSystem\System\Collections</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Collections\Comparer.h">
+      <Filter>includes\NotNetSystem\System\Collections</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Collections\DictionaryBase.h">
+      <Filter>includes\NotNetSystem\System\Collections</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Collections\DictionaryEntry.h">
+      <Filter>includes\NotNetSystem\System\Collections</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Collections\Hashtable.h">
+      <Filter>includes\NotNetSystem\System\Collections</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Collections\IComparer.h">
+      <Filter>includes\NotNetSystem\System\Collections</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Collections\IDictionary.h">
+      <Filter>includes\NotNetSystem\System\Collections</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Collections\IDictionaryEnumerator.h">
+      <Filter>includes\NotNetSystem\System\Collections</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Collections\IHashCodeProvider.h">
+      <Filter>includes\NotNetSystem\System\Collections</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Collections\Queue.h">
+      <Filter>includes\NotNetSystem\System\Collections</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Collections\ReadOnlyCollectionBase.h">
+      <Filter>includes\NotNetSystem\System\Collections</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Collections\SortedList.h">
+      <Filter>includes\NotNetSystem\System\Collections</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Collections\Generic\Dictionary__G2.h">
+      <Filter>includes\NotNetSystem\System\Collections\Generic</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Collections\Generic\IDictionary__G2.h">
+      <Filter>includes\NotNetSystem\System\Collections\Generic</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Collections\Generic\KeyValuePair__G2.h">
+      <Filter>includes\NotNetSystem\System\Collections\Generic</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Collections\Generic\List__G1.h">
+      <Filter>includes\NotNetSystem\System\Collections\Generic</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Collections\ObjectModel\Collection__G1.h">
+      <Filter>includes\NotNetSystem\System\Collections\Specialized</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Collections\Specialized\BitVector32.h">
+      <Filter>includes\NotNetSystem\System\Collections\ObjectModel</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Collections\Specialized\HybridDictionary.h">
+      <Filter>includes\NotNetSystem\System\Collections\ObjectModel</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Collections\Specialized\ListDictionary.h">
+      <Filter>includes\NotNetSystem\System\Collections\ObjectModel</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Collections\Specialized\StringCollection.h">
+      <Filter>includes\NotNetSystem\System\Collections\ObjectModel</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Collections\Specialized\StringEnumerator.h">
+      <Filter>includes\NotNetSystem\System\Collections\ObjectModel</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Diagnostics\Debug.h">
+      <Filter>includes\NotNetSystem\System\Diagnostics</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Diagnostics\Trace.h">
+      <Filter>includes\NotNetSystem\System\Diagnostics</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Globalization\CultureInfo.h">
+      <Filter>includes\NotNetSystem\System\Globalization</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Globalization\NumberFormatInfo.h">
+      <Filter>includes\NotNetSystem\System\Globalization</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Globalization\UnicodeCategory.h">
+      <Filter>includes\NotNetSystem\System\Globalization</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\IO\BinaryReader.h">
+      <Filter>includes\NotNetSystem\System\IO</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\IO\BinaryWriter.h">
+      <Filter>includes\NotNetSystem\System\IO</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\IO\Directory.h">
+      <Filter>includes\NotNetSystem\System\IO</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\IO\DirectoryInfo.h">
+      <Filter>includes\NotNetSystem\System\IO</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\IO\File.h">
+      <Filter>includes\NotNetSystem\System\IO</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\IO\FileAccess.h">
+      <Filter>includes\NotNetSystem\System\IO</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\IO\FileInfo.h">
+      <Filter>includes\NotNetSystem\System\IO</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\IO\FileMode.h">
+      <Filter>includes\NotNetSystem\System\IO</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\IO\FileStream.h">
+      <Filter>includes\NotNetSystem\System\IO</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\IO\FileSystemInfo.h">
+      <Filter>includes\NotNetSystem\System\IO</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\IO\MemoryStream.h">
+      <Filter>includes\NotNetSystem\System\IO</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\IO\Stream.h">
+      <Filter>includes\NotNetSystem\System\IO</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\IO\StreamReader.h">
+      <Filter>includes\NotNetSystem\System\IO</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\IO\StreamWriter.h">
+      <Filter>includes\NotNetSystem\System\IO</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\IO\TextReader.h">
+      <Filter>includes\NotNetSystem\System\IO</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\IO\TextWriter.h">
+      <Filter>includes\NotNetSystem\System\IO</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Net\IPAddress.h">
+      <Filter>includes\NotNetSystem\System\Net</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Net\Various.h">
+      <Filter>includes\NotNetSystem\System\Net</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Xml\XmlNodeType.h">
+      <Filter>includes\NotNetSystem\System\Xml</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Xml\XmlTextWriter.h">
+      <Filter>includes\NotNetSystem\System\Xml</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Xml\Schema\ValidationEventArgs.h">
+      <Filter>includes\NotNetSystem\System\Xml\Schema</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Xml\Schema\XmlSeverityType.h">
+      <Filter>includes\NotNetSystem\System\Xml\Schema</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Threading\Interlocked.h">
+      <Filter>includes\NotNetSystem\System\Threading</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Threading\Thread.h">
+      <Filter>includes\NotNetSystem\System\Threading</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Threading\ThreadStart.h">
+      <Filter>includes\NotNetSystem\System\Threading</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Threading\WaitHandle.h">
+      <Filter>includes\NotNetSystem\System\Threading</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Text\Encoding.h">
+      <Filter>includes\NotNetSystem\System\Text</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Text\ExtendedNormalizationForms.h">
+      <Filter>includes\NotNetSystem\System\Text</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Text\NormalizationForm.h">
+      <Filter>includes\NotNetSystem\System\Text</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Runtime\InteropServices\_Attribute.h">
+      <Filter>includes\NotNetSystem\System\Runtime\InteropServices</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Runtime\InteropServices\_Exception.h">
+      <Filter>includes\NotNetSystem\System\Runtime\InteropServices</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Runtime\InteropServices\_Thread.h">
+      <Filter>includes\NotNetSystem\System\Runtime\InteropServices</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Runtime\InteropServices\GCHandle.h">
+      <Filter>includes\NotNetSystem\System\Runtime\InteropServices</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Runtime\InteropServices\GCHandleType.h">
+      <Filter>includes\NotNetSystem\System\Runtime\InteropServices</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Runtime\InteropServices\UnmanagedType.h">
+      <Filter>includes\NotNetSystem\System\Runtime\InteropServices</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Runtime\Serialization\FormatterConverter.h">
+      <Filter>includes\NotNetSystem\System\Runtime\Serialization</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Runtime\Serialization\ISerializable.h">
+      <Filter>includes\NotNetSystem\System\Runtime\Serialization</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Runtime\Serialization\ISerializationSurrogate.h">
+      <Filter>includes\NotNetSystem\System\Runtime\Serialization</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Runtime\Serialization\SerializationEntry.h">
+      <Filter>includes\NotNetSystem\System\Runtime\Serialization</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Runtime\Serialization\SerializationInfo.h">
+      <Filter>includes\NotNetSystem\System\Runtime\Serialization</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Runtime\Serialization\SerializationInfoEnumerator.h">
+      <Filter>includes\NotNetSystem\System\Runtime\Serialization</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Runtime\Serialization\StreamingContext.h">
+      <Filter>includes\NotNetSystem\System\Runtime\Serialization</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Reflection\BindingFlags.h">
+      <Filter>includes\NotNetSystem\System\Reflection</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Reflection\MethodBase.h">
+      <Filter>includes\NotNetSystem\System\Reflection</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Reflection\MethodInfo.h">
+      <Filter>includes\NotNetSystem\System\Reflection</Filter>
+    </ClInclude>
+    <ClInclude Include="includes\NotNetSystem\System\Reflection\Missing.h">
+      <Filter>includes\NotNetSystem\System\Reflection</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="sources\NotNetSystem.cpp">
+      <Filter>sources</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\ArgumentException.cpp">
+      <Filter>sources\System</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\Attribute.cpp">
+      <Filter>sources\System</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\BitConverter.cpp">
+      <Filter>sources\System</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\Convert.cpp">
+      <Filter>sources\System</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\DateTime.cpp">
+      <Filter>sources\System</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\DBNull.cpp">
+      <Filter>sources\System</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\Environment.cpp">
+      <Filter>sources\System</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\Exception.cpp">
+      <Filter>sources\System</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\GC.cpp">
+      <Filter>sources\System</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\IFormatProvider.cpp">
+      <Filter>sources\System</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\IntPtr.cpp">
+      <Filter>sources\System</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\NotImplementedException.cpp">
+      <Filter>sources\System</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\NotSupportedException.cpp">
+      <Filter>sources\System</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\Random.cpp">
+      <Filter>sources\System</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\TimeSpan.cpp">
+      <Filter>sources\System</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\Uri.cpp">
+      <Filter>sources\System</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\Collections\ArrayList.cpp">
+      <Filter>sources\System\Collections</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\Collections\DictionaryEntry.cpp">
+      <Filter>sources\System\Collections</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\Collections\Hashtable.cpp">
+      <Filter>sources\System\Collections</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\Collections\IDictionary.cpp">
+      <Filter>sources\System\Collections</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\Collections\IDictionaryEnumerator.cpp">
+      <Filter>sources\System\Collections</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\Collections\Queue.cpp">
+      <Filter>sources\System\Collections</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\Collections\Specialized\StringCollection.cpp">
+      <Filter>sources\System\Collections\Specialized</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\Collections\Specialized\StringEnumerator.cpp">
+      <Filter>sources\System\Collections\Specialized</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\Globalization\CultureInfo.cpp">
+      <Filter>sources\System\Globalization</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\Reflection\Missing.cpp">
+      <Filter>sources\System\Reflection</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\Runtime\InteropServices\_Attribute.cpp">
+      <Filter>sources\System\Runtime\InteropServices</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\Runtime\InteropServices\_Exception.cpp">
+      <Filter>sources\System\Runtime\InteropServices</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\System\Runtime\Serialization\ISerializable.cpp">
+      <Filter>sources\System\Runtime\Serialization</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>
